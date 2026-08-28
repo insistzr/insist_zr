@@ -9,9 +9,12 @@
 4. 选择 Source/STM32F407VGT6.epro。
 5. 等待工程导入完成。
 6. 打开原理图和PCB进行查看或修改。
+
 免责声明
 本项目主要用于学习、研究和个人开发。使用者应自行检查电路设计和生产文件。因使用本项目产生的任何损失，项目作者不承担责任。
 作者：insist_zr
+
+
 English:
 This is an expansion board for the STM32F407VGT6 SkyStar, compatible with the STM32F407VET6. It features a 12V power input and uses the HY19P03D PMOS as a switch, combined with a BZT52C16 Zener diode to form a robust power input protection circuit. A P03B voltage reduction module steps down the voltage to 5V and 3.3V. The 5V, 3.3V, and GND power rails are brought out via an 8-pin header. All 80 pins of the development board are accessible through headers. The board includes two custom LEDs, four independent buttons, an integrated Bluetooth module, TB6612 motor driver module, two encoder motors, MPU6050 motion sensor, stepper motor, three servo motors, OLED display, buzzer, 8-channel grayscale line-following sensors, Lushanpai K230 interface, and CAN communication interface.
 
